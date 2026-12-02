@@ -1,19 +1,19 @@
 Origin: Node.js Unofficial Builds
 Label: nodejs-unofficial-builds
 Codename: trixie
-Date: Sat, 07 Nov 2026 13:13:55 UTC
+Date: Wed, 02 Dec 2026 03:05:19 UTC
 Architectures: riscv64
 Components: main
 Description: Node.js unofficial builds for RISC-V 64-bit
 MD5Sum:
- 259edcf894deb88cb92b9c5d6fa15711 906 main/binary-riscv64/Packages
- 55addf9b707fe064f6b48016db8475ad 566 main/binary-riscv64/Packages.gz
+ 65b6ab93bfbfdafaa3735ad65ee5163e 906 main/binary-riscv64/Packages
+ 3cf390362c16c0be737405460735fb49 569 main/binary-riscv64/Packages.gz
  a4ca7ceb0aca42d54091ade771b460d9 161 main/binary-riscv64/Release
 SHA1:
- 46d28837bf195f3863509324f9b98ae5a876fca2 906 main/binary-riscv64/Packages
- dbd3b72458a61d639179f7cfb83a067600119d3a 566 main/binary-riscv64/Packages.gz
+ 8c675b75787245e3db36f406faf8f540eec86a90 906 main/binary-riscv64/Packages
+ 6894a158594a59f3b1c5b4533f5e6f8aec48b878 569 main/binary-riscv64/Packages.gz
  f390dfd53c93e626f9fe302c0aeb3d0068c84af6 161 main/binary-riscv64/Release
 SHA256:
- 61bb12213297bed059fca568888e99f0254c97ce04e6eb380e10050915a53a19 906 main/binary-riscv64/Packages
- 1a2e39a2ff2774dbbaf8db220fd6d10600b40b513aeae0258a7b51ed1f4e8277 566 main/binary-riscv64/Packages.gz
+ 6b20bf097b3c5fd7e296fbe9b98cddecb2de8c17105449fcaa36b5505e8123a8 906 main/binary-riscv64/Packages
+ 75cb36379b59c0f7e83fc8aa3cd073d8ae37ab59812cd6fd7c62659aa5bc1fb4 569 main/binary-riscv64/Packages.gz
  e531f4a6e279bb2d502358ab42aadc1e9337f5e0a01258318630f2f60d612abf 161 main/binary-riscv64/Release
